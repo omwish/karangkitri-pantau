@@ -1,0 +1,308 @@
+{
+  "karangkitri": [
+    {
+      "tanggal": "2026-04-26",
+      "uraian": "Subsidi kerjabakti di KRPL RW 4 bersama Kaderling Kecamatan",
+      "debet": 200000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-05-30",
+      "uraian": "Pembelian 9 banner lingkungan untuk dipasang di Kelurahan",
+      "debet": 0,
+      "kredit": 85000
+    },
+    {
+      "tanggal": "2026-05-31",
+      "uraian": "Subsidi kerjabakti di Kelurahan bersama kaderling Kecamatan",
+      "debet": 100000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-05-31",
+      "uraian": "Konsumsi kerja bakti di Kelurahan",
+      "debet": 0,
+      "kredit": 100000
+    },
+    {
+      "tanggal": "2026-06-07",
+      "uraian": "Penjualan hasil panen karangkitri (kangkung dan brokoli)",
+      "debet": 30000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-07-20",
+      "uraian": "Penjualan hasil panen karangkitri (sawi dan brokoli)",
+      "debet": 25000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-07-24",
+      "uraian": "Pembelian sekam bakar untuk karangkitri Kelurahan",
+      "debet": 0,
+      "kredit": 20000
+    },
+    {
+      "tanggal": "2026-09-01",
+      "uraian": "Penjualan hasil panen karangkitri (kangkung)",
+      "debet": 46000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-09-16",
+      "uraian": "Penjualan hasil panen (bu Erni)",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-14",
+      "uraian": "Konsumsi kerja bakti",
+      "debet": 0,
+      "kredit": 15000
+    },
+    {
+      "tanggal": "2026-09-28",
+      "uraian": "Penjualan brokoli dan tomat (Bu Erni)",
+      "debet": 10000,
+      "kredit": 0
+    }
+  ],
+  "krpl": [
+    {
+      "tanggal": "2026-06-03",
+      "uraian": "Penjualan buah pace bu Luluk Hariadi",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-03",
+      "uraian": "Penjualan sayur pakcoy bu Tyas",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-16",
+      "uraian": "Penjualan pisang  gajih bu Luluk Hariadi",
+      "debet": 20000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-16",
+      "uraian": "Penjualan pisang gajih  bu Wisnu",
+      "debet": 20000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-16",
+      "uraian": "Penjualan pisang  gajih bu Misbah",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-16",
+      "uraian": "Penjualan pisang  gajih bu Dwi Dasa",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-16",
+      "uraian": "Penjualan daun luntas bu Dwi Dasa",
+      "debet": 5000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-07-30",
+      "uraian": "Penjualan buah kondur bu Luluk Hariadi",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-07-30",
+      "uraian": "Penjualan lombok kecil bu Luluk Hariadi",
+      "debet": 5000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-05",
+      "uraian": "Konsumsi kerja bakti bersama mahasiswa Unmer di KRPL",
+      "debet": 0,
+      "kredit": 50000
+    },
+    {
+      "tanggal": "2026-08-05",
+      "uraian": "Pembelian sapu ijuk,cikrak dan kawat 2 Meter (pak Hudi)",
+      "debet": 0,
+      "kredit": 50000
+    },
+    {
+      "tanggal": "2026-08-05",
+      "uraian": "Penjualan sawi pakcoy dan terong bu Hudi",
+      "debet": 15000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-08",
+      "uraian": "Penjualan jeruk nipis bu Lurah",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-09",
+      "uraian": "Penjualan jeruk nipis bu Hudi",
+      "debet": 5000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-15",
+      "uraian": "Penjualan 6 polibag bibit pepaya bu Lurah",
+      "debet": 30000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-15",
+      "uraian": "Penjualan pisang 3 cengkeh bu Atik",
+      "debet": 30000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-16",
+      "uraian": "Penjualan pisang 3 cengkeh bu Milud",
+      "debet": 30000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-17",
+      "uraian": "Penjualan pisang 3 cengkeh bu Asmungi",
+      "debet": 30000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-18",
+      "uraian": "Penjualan pisang 2 cengkeh bu Tijah",
+      "debet": 20000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-19",
+      "uraian": "Penjualan pisang 2 cengkeh bu Lurah",
+      "debet": 20000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-20",
+      "uraian": "Penjualan pisang 1 cengkeh pak Wisnu",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-20",
+      "uraian": "Penjualan pisang 1 cengkeh Bu Agung RW",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-20",
+      "uraian": "Penjualan 1 cengkeh pisang bu Tyas",
+      "debet": 10000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-09-02",
+      "uraian": "Penjualan 16 bibit pepaya oleh Kelurahan",
+      "debet": 50000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-09-23",
+      "uraian": "Penjualan Panen terong dan pisang gajih",
+      "debet": 125000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-03",
+      "uraian": "Bersih2 area KRPL oleh pak Rokhim",
+      "debet": 0,
+      "kredit": 70000
+    },
+    {
+      "tanggal": "2026-10-06",
+      "uraian": "Pembelian 1 set alat2 potong untuk berkebun",
+      "debet": 0,
+      "kredit": 130000
+    },
+    {
+      "tanggal": "2026-10-10",
+      "uraian": "Penjualan telo bu Tyas",
+      "debet": 15000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-22",
+      "uraian": "Penjualan jeruk nipis dan lombok besar (bu Lurah,bu Parno,bu Hudi)",
+      "debet": 20000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-25",
+      "uraian": "Penjualan kondur bu Rohmah",
+      "debet": 50000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-25",
+      "uraian": "Penjualan lombok kecil bu Hariadi",
+      "debet": 5000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-25",
+      "uraian": "Penjualan kunci bu Elok",
+      "debet": 2000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-25",
+      "uraian": "Penjualan lombok besar bu Hudi",
+      "debet": 10000,
+      "kredit": 0
+    }
+  ],
+  "tabungan_sampah": [
+    {
+      "tanggal": "2026-05-07",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 6580,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-06-02",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 4200,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-07-07",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 4032,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-07-18",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 4788,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-06",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 2380,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-08-21",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 9660,
+      "kredit": 0
+    }
+  ]
+}

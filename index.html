@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karangkitri Pantau - Kelurahan Karangketug</title>
+
+<style>
+:root{
+  --bg:#f3faf3;
+  --card:#fff;
+  --ink:#243024;
+  --muted:#667066;
+  --green:#4caf50;
+  --green-dark:#2e7d32;
+  --green-soft:rgba(76,175,80,.10);
+  --line:#dce8dc;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+}
+
+header{
+  background:linear-gradient(135deg,#2e7d32,#66bb6a);
+  color:#fff;
+  padding:20px;
+}
+
+header h1{
+  margin:0;
+  font-size:25px;
+}
+
+header p{
+  margin:5px 0 0;
+  opacity:.92;
+}
+
+main{
+  max-width:1180px;
+  margin:18px auto;
+  padding:0 14px;
+}
+
+.tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:14px;
+}
+
+.tab{
+  border:1px solid #cfe0cf;
+  background:#fff;
+  color:#285c2b;
+  border-radius:10px;
+  padding:10px 14px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.tab.active{
+  background:var(--green-dark);
+  color:#fff;
+  border-color:var(--green-dark);
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:16px;
+  box-shadow:0 2px 8px rgba(0,0,0,.05);
+  margin-bottom:14px;
+}
+
+.tabpanel{
+  display:none;
+}
+
+.tabpanel.active{
+  display:block;
+}
+
+.table-wrap{
+  overflow:auto;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th,td{
+  border-bottom:1px solid var(--line);
+  padding:9px 8px;
+  text-align:left;
+  font-size:14px;
+}
+
+th{
+  background:#edf7ed;
+  color:#285c2b;
+}
+
+.right{
+  text-align:right;
+}
+
+.nowrap{
+  white-space:nowrap;
+}
+
+.small{
+  font-size:12px;
+  color:var(--muted);
+}
+
+.status{
+  background:rgba(76,175,80,.10);
+  border:1px solid rgba(46,125,50,.18);
+  border-radius:10px;
+  padding:9px 12px;
+  margin-bottom:14px;
+  font-size:13px;
+  color:#356238;
+}
+
+.summary-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+.summary-card{
+  background:rgba(76,175,80,.10);
+  border:1px solid rgba(46,125,50,.18);
+  border-radius:14px;
+  padding:16px;
+}
+
+.summary-card h3{
+  margin:0 0 12px;
+  color:var(--green-dark);
+}
+
+.total-card{
+  margin-top:14px;
+  background:rgba(76,175,80,.14);
+  border:1px solid rgba(46,125,50,.22);
+  border-radius:14px;
+  padding:16px;
+}
+
+.total-card h3{
+  margin:0 0 10px;
+  color:var(--green-dark);
+}
+
+footer{
+  text-align:center;
+  padding:18px 10px 24px;
+  color:#5f6d60;
+  font-size:13px;
+}
+
+@media(max-width:900px){
+  .summary-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:600px){
+  header h1{
+    font-size:20px;
+  }
+
+  th,td{
+    font-size:13px;
+  }
+}
+
+@media print{
+  @page{
+    size:A4 portrait;
+    margin:10mm;
+  }
+
+  body{
+    background:#fff;
+    font-size:11px;
+  }
+
+  header{
+    padding:10px 0;
+    background:#fff;
+    color:#222;
+  }
+
+  header h1{
+    font-size:18px;
+  }
+
+  header p{
+    display:none;
+  }
+
+  main{
+    max-width:none;
+    margin:8px 0;
+    padding:0;
+  }
+
+  .tabs,
+  .status{
+    display:none!important;
+  }
+
+  #ringkasan{
+    display:block!important;
+  }
+
+  .summary-grid{
+    grid-template-columns:repeat(3,1fr);
+    gap:8px;
+  }
+
+  .summary-card{
+    padding:9px;
+  }
+
+  .summary-card h3{
+    font-size:12px;
+    margin-bottom:6px;
+  }
+
+  .summary-card td{
+    padding:4px 5px;
+    font-size:10px;
+  }
+
+  .total-card{
+    margin-top:8px;
+    padding:9px;
+  }
+
+  .total-card h3{
+    font-size:12px;
+  }
+
+  .total-card td{
+    padding:4px 5px;
+    font-size:10px;
+  }
+
+  footer{
+    padding:8px 0 0;
+    font-size:10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌿 Karangkitri - Kelurahan Karangketug</h1>
+  <p>Mode Pantau / Read Only</p>
+</header>
+
+<main>
+
+  <div class="status">
+    👀 Mode Pantau — Data diperbarui dari Log Book utama.
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="bukaTab('karangkitri',this)">🌱 Karangkitri</button>
+    <button class="tab" onclick="bukaTab('krpl',this)">🌿 KRPL RW 4</button>
+    <button class="tab" onclick="bukaTab('tabungan_sampah',this)">♻️ Tabungan Sampah</button>
+    <button class="tab" onclick="bukaTab('ringkasan',this)">📊 Ringkasan</button>
+  </div>
+
+  <section id="karangkitri" class="tabpanel active">
+    <div class="card table-wrap">
+      <h2>🌱 Karangkitri</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Tanggal</th>
+            <th>Uraian</th>
+            <th>Debet</th>
+            <th>Kredit</th>
+            <th>Saldo</th>
+          </tr>
+        </thead>
+        <tbody id="table_karangkitri"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="krpl" class="tabpanel">
+    <div class="card table-wrap">
+      <h2>🌿 KRPL RW 4</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Tanggal</th>
+            <th>Uraian</th>
+            <th>Debet</th>
+            <th>Kredit</th>
+            <th>Saldo</th>
+          </tr>
+        </thead>
+        <tbody id="table_krpl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tabungan_sampah" class="tabpanel">
+    <div class="card table-wrap">
+      <h2>♻️ Tabungan Sampah</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Tanggal</th>
+            <th>Uraian</th>
+            <th>Debet</th>
+            <th>Kredit</th>
+            <th>Saldo</th>
+          </tr>
+        </thead>
+        <tbody id="table_tabungan_sampah"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ringkasan" class="tabpanel">
+
+    <div class="card">
+      <h2>📊 Ringkasan</h2>
+
+      <div class="summary-grid">
+
+        <div class="summary-card">
+          <h3>🌱 Karangkitri</h3>
+          <table>
+            <tr>
+              <td>Debet</td>
+              <td class="right" id="sum_karangkitri_debet">Rp0</td>
+            </tr>
+            <tr>
+              <td>Kredit</td>
+              <td class="right" id="sum_karangkitri_kredit">Rp0</td>
+            </tr>
+            <tr>
+              <td><b>Saldo</b></td>
+              <td class="right">
+                <b id="sum_karangkitri_saldo">Rp0</b>
+              </td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="summary-card">
+          <h3>🌿 KRPL RW 4</h3>
+          <table>
+            <tr>
+              <td>Debet</td>
+              <td class="right" id="sum_krpl_debet">Rp0</td>
+            </tr>
+            <tr>
+              <td>Kredit</td>
+              <td class="right" id="sum_krpl_kredit">Rp0</td>
+            </tr>
+            <tr>
+              <td><b>Saldo</b></td>
+              <td class="right">
+                <b id="sum_krpl_saldo">Rp0</b>
+              </td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="summary-card">
+          <h3>♻️ Tabungan Sampah</h3>
+          <table>
+            <tr>
+              <td>Debet</td>
+              <td class="right" id="sum_tabungan_sampah_debet">Rp0</td>
+            </tr>
+            <tr>
+              <td>Kredit</td>
+              <td class="right" id="sum_tabungan_sampah_kredit">Rp0</td>
+            </tr>
+            <tr>
+              <td><b>Saldo</b></td>
+              <td class="right">
+                <b id="sum_tabungan_sampah_saldo">Rp0</b>
+              </td>
+            </tr>
+          </table>
+        </div>
+
+      </div>
+
+      <div class="total-card">
+        <h3>📌 Total Keseluruhan</h3>
+
+        <table>
+          <tr>
+            <td>Total Debet</td>
+            <td class="right">
+              <b id="sum_total_debet">Rp0</b>
+            </td>
+          </tr>
+          <tr>
+            <td>Total Kredit</td>
+            <td class="right">
+              <b id="sum_total_kredit">Rp0</b>
+            </td>
+          </tr>
+          <tr>
+            <td>Total Saldo</td>
+            <td class="right">
+              <b id="sum_total_saldo">Rp0</b>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Wisnu Hardono - Karangkitri - Kelurahan Karangketug
+</footer>
+
+<script>
+
+let DB={
+  karangkitri:[],
+  krpl:[],
+  tabungan_sampah:[]
+};
+
+function rupiah(n){
+  return 'Rp'+(Number(n)||0).toLocaleString('id-ID');
+}
+
+function esc(s){
+  return String(s??'')
+    .replaceAll('&','&amp;')
+    .replaceAll('<','&lt;')
+    .replaceAll('>','&gt;')
+    .replaceAll('"','&quot;')
+    .replaceAll("'","&#039;");
+}
+
+function formatTanggal(t){
+  if(!t) return '-';
+
+  const p=t.split('-');
+
+  if(p.length!==3) return t;
+
+  return `${p[2]}-${p[1]}-${p[0]}`;
+}
+
+function bukaTab(id,btn){
+
+  document.querySelectorAll('.tabpanel')
+    .forEach(x=>x.classList.remove('active'));
+
+  document.querySelectorAll('.tab')
+    .forEach(x=>x.classList.remove('active'));
+
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+
+  if(id==='ringkasan'){
+    renderRingkasan();
+  }
+}
+
+function renderTable(type){
+
+  const rows=DB[type]||[];
+
+  let saldo=0;
+
+  document.getElementById('table_'+type).innerHTML=
+    rows.length
+    ? rows.map((x,i)=>{
+
+        saldo +=
+          (Number(x.debet)||0) -
+          (Number(x.kredit)||0);
+
+        return `
+          <tr>
+            <td>${i+1}</td>
+            <td class="nowrap">${formatTanggal(x.tanggal)}</td>
+            <td>${esc(x.uraian)}</td>
+            <td class="right">${rupiah(x.debet)}</td>
+            <td class="right">${rupiah(x.kredit)}</td>
+            <td class="right"><b>${rupiah(saldo)}</b></td>
+          </tr>
+        `;
+
+      }).join('')
+    : `<tr>
+         <td colspan="6" class="small">
+           Belum ada transaksi.
+         </td>
+       </tr>`;
+}
+
+function hitung(type){
+
+  const rows=DB[type]||[];
+
+  const debet=rows.reduce(
+    (a,x)=>a+(Number(x.debet)||0),0
+  );
+
+  const kredit=rows.reduce(
+    (a,x)=>a+(Number(x.kredit)||0),0
+  );
+
+  return {
+    debet,
+    kredit,
+    saldo:debet-kredit
+  };
+}
+
+function renderRingkasan(){
+
+  const a=hitung('karangkitri');
+  const b=hitung('krpl');
+  const c=hitung('tabungan_sampah');
+
+  document.getElementById('sum_karangkitri_debet').textContent=
+    rupiah(a.debet);
+
+  document.getElementById('sum_karangkitri_kredit').textContent=
+    rupiah(a.kredit);
+
+  document.getElementById('sum_karangkitri_saldo').textContent=
+    rupiah(a.saldo);
+
+  document.getElementById('sum_krpl_debet').textContent=
+    rupiah(b.debet);
+
+  document.getElementById('sum_krpl_kredit').textContent=
+    rupiah(b.kredit);
+
+  document.getElementById('sum_krpl_saldo').textContent=
+    rupiah(b.saldo);
+
+  document.getElementById('sum_tabungan_sampah_debet').textContent=
+    rupiah(c.debet);
+
+  document.getElementById('sum_tabungan_sampah_kredit').textContent=
+    rupiah(c.kredit);
+
+  document.getElementById('sum_tabungan_sampah_saldo').textContent=
+    rupiah(c.saldo);
+
+  document.getElementById('sum_total_debet').textContent=
+    rupiah(a.debet+b.debet+c.debet);
+
+  document.getElementById('sum_total_kredit').textContent=
+    rupiah(a.kredit+b.kredit+c.kredit);
+
+  document.getElementById('sum_total_saldo').textContent=
+    rupiah(a.saldo+b.saldo+c.saldo);
+}
+
+async function loadData(){
+
+  try{
+
+    const r=await fetch('./data.json');
+
+    if(!r.ok){
+      throw new Error('Gagal mengambil data');
+    }
+
+    DB=await r.json();
+
+    DB.karangkitri=DB.karangkitri||[];
+    DB.krpl=DB.krpl||[];
+    DB.tabungan_sampah=DB.tabungan_sampah||[];
+
+    renderTable('karangkitri');
+    renderTable('krpl');
+    renderTable('tabungan_sampah');
+    renderRingkasan();
+
+  }catch(e){
+
+    console.error(e);
+
+    document.querySelector('.status').textContent=
+      '⚠️ Data belum dapat dimuat.';
+  }
+}
+
+loadData();
+
+</script>
+
+</body>
+</html>
