@@ -65,6 +65,12 @@
       "uraian": "Penjualan brokoli dan tomat (Bu Erni)",
       "debet": 10000,
       "kredit": 0
+    },
+    {
+      "tanggal": "2026-10-30",
+      "uraian": "Penjualan brokoli (bu Atik)",
+      "debet": 5000,
+      "kredit": 0
     }
   ],
   "krpl": [
@@ -265,6 +271,30 @@
       "uraian": "Penjualan lombok besar bu Hudi",
       "debet": 10000,
       "kredit": 0
+    },
+    {
+      "tanggal": "2026-11-26",
+      "uraian": "Penjualan pisang dan pepaya pak Wisnu",
+      "debet": 20000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-11-26",
+      "uraian": "Penjualan pisang 1 tundun, kondur dan jeruk nipis bu Farida Ketug RW3",
+      "debet": 130000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-11-26",
+      "uraian": "Penjualan pisang,kenikir,kangkung bu Khoirul",
+      "debet": 15000,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-11-26",
+      "uraian": "Penjualan pisang dan ontong pak Hudi",
+      "debet": 25000,
+      "kredit": 0
     }
   ],
   "tabungan_sampah": [
@@ -302,6 +332,18 @@
       "tanggal": "2026-08-21",
       "uraian": "Tabungan sampah Kelurahan",
       "debet": 9660,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-09-24",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 7980,
+      "kredit": 0
+    },
+    {
+      "tanggal": "2026-11-08",
+      "uraian": "Tabungan sampah Kelurahan",
+      "debet": 2240,
       "kredit": 0
     }
   ]
